@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<title>LienSocial | Coaching en relation d'aide en visioconférence</title>
+<meta name="description" content="Clarifiez un enjeu précis avec écoute et enseignement. Coaching en relation d'aide en visioconférence, pour adultes de 25 à 75 ans.">
+<style>
+:root{--vert:#1b2f55;--vert2:#5b78a8;--clair:#eef2f8;--sable:#fbf7f6;--texte:#2a3347;--accent:#a85d6b;--rose:#f3d5da}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Lato','Segoe UI',Arial,sans-serif;font-weight:300;color:var(--texte);line-height:1.65;background:#fff}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600}.btn{font-family:'Lato',Arial,sans-serif}
+.wrap{max-width:1020px;margin:0 auto;padding:0 22px}
+header{background:var(--vert);color:#fff;padding:14px 0}
+header .wrap{display:flex;justify-content:space-between;align-items:center}
+.logo{font:700 1.3rem 'Segoe UI',Arial,sans-serif;letter-spacing:.5px}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:14px 28px;border-radius:40px;font-size:1.05rem;letter-spacing:.4px;transition:.2s}
+.btn:hover{filter:brightness(1.1);transform:translateY(-1px)}
+.btn.sm{padding:9px 18px;font-size:.95rem}
+.btn.alt{background:transparent;border:2px solid var(--vert);color:var(--vert)}
+.hero{background:linear-gradient(135deg,var(--vert),#10213f);color:#fff;padding:80px 0 90px}
+.hero h1{text-align:left;font-size:clamp(2.1rem,5vw,3.3rem);font-weight:500;line-height:1.2;max-width:720px;margin:0 0 22px}
+.hero p{max-width:640px;font-size:1.15rem;opacity:.95;margin:0 0 30px}
+.hero small{display:block;margin-top:14px;opacity:.8}
+section{padding:64px 0}
+section.alt{background:var(--sable)}
+h2{color:var(--vert);font-size:2.3rem;margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:24px}
+.card{background:var(--clair);border-radius:20px;padding:22px}
+.card h3{margin:0 0 8px;color:var(--vert);font-size:1.1rem}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.chips span{background:var(--clair);color:var(--vert);padding:8px 16px;border-radius:30px;font-family:'Segoe UI',Arial,sans-serif;font-size:.95rem}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:24px}
+.step{background:#fff;border-radius:12px;padding:22px;border-top:4px solid var(--vert2);box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.step::before{counter-increment:s;content:counter(s);display:inline-block;background:var(--vert);color:#fff;border-radius:50%;width:32px;height:32px;text-align:center;line-height:32px;font-weight:700;margin-bottom:8px;font-family:Arial}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin:26px 0}
+.stat{text-align:center;background:var(--vert);color:#fff;border-radius:12px;padding:20px 12px}
+.stat b{display:block;font:700 2rem 'Segoe UI',Arial,sans-serif;color:#f3d5da}
+.price{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;margin-top:26px}
+.plan{background:#fff;border:2px solid var(--clair);border-radius:14px;padding:30px;text-align:center}
+.plan.best{border-color:var(--accent);position:relative}
+.plan.best::before{content:"Meilleure valeur";position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--accent);color:#fff;padding:3px 14px;border-radius:20px;font:700 .8rem Arial}
+.plan .p{font:700 2.6rem 'Segoe UI',Arial,sans-serif;color:var(--vert)}
+.plan .p small{font-size:1rem;color:#666;font-weight:400}
+.note{font-size:.92rem;color:#555;margin-top:16px}
+.lead{background:var(--vert);color:#fff;border-radius:16px;padding:36px;text-align:center}
+.lead h2{color:#fff}
+.lead form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.lead input{padding:13px 16px;border-radius:8px;border:0;min-width:260px;font-size:1rem}
+details{background:#fff;border-radius:10px;padding:14px 18px;margin-bottom:10px;border:1px solid #e1e8e3}
+summary{cursor:pointer;font:600 1.05rem 'Segoe UI',Arial,sans-serif;color:var(--vert)}
+.final{text-align:center;background:var(--clair)}
+.coach{display:grid;grid-template-columns:260px 1fr;gap:34px;align-items:center;margin-bottom:10px}.coach img{width:260px;height:320px;object-fit:cover;border-radius:130px 130px 20px 20px;border:6px solid #fff;box-shadow:0 6px 22px rgba(27,47,85,.18)}@media(max-width:700px){.coach{grid-template-columns:1fr;justify-items:center;text-align:center}}.disclaimer{background:#fff8e6;border-left:4px solid var(--accent);padding:12px 16px;font-size:.92rem;border-radius:6px;margin-top:22px}
+footer{background:#10213f;color:#cfe0d6;padding:30px 0;font-size:.9rem}
+footer a{color:#f3d5da}
+.sticky{position:fixed;bottom:14px;right:14px;z-index:9;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+@media(min-width:800px){.sticky{display:none}}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+  <div class="logo">LienSocial</div>
+  <a class="btn sm" href="#rdv">Prendre rendez-vous</a>
+</div></header>
+
+<!-- 1. ACCROCHE (douleur en haut à gauche + CTA) -->
+<div class="hero"><div class="wrap">
+  <h1>Vous portez tout seul ce qui vous pèse, et personne ne semble comprendre ce que vous vivez?</h1>
+  <p>Chez LienSocial, une coach spécialisée en relation d'aide vous écoute, vous aide à démêler ce qui est confus et vous offre des outils concrets pour avancer. Par visioconférence, où que vous soyez.</p>
+  <a class="btn" href="CALENDLY_LIEN_ICI" target="_blank" rel="noopener">Prendre rendez-vous avec une coach</a>
+  <small>Pour adultes de 25 à 75 ans · Séances en visioconférence · Espace confidentiel et sécuritaire</small>
+</div></div>
+
+<!-- 2. PROBLÈME / EMPATHIE -->
+<section><div class="wrap">
+  <h2>Vous vous reconnaissez peut-être ici</h2>
+  <div class="grid">
+    <div class="card"><h3>Un peu de confusion</h3><p>Les pensées tournent en boucle et vous n'arrivez plus à voir clair dans votre situation.</p></div>
+    <div class="card"><h3>L'isolement</h3><p>Vous avez l'impression de n'avoir personne à qui parler vraiment, sans jugement.</p></div>
+    <div class="card"><h3>L'évitement</h3><p>Certaines situations vous angoissent, alors vous les évitez, et votre vie rétrécit.</p></div>
+    <div class="card"><h3>Un passage difficile</h3><p>Un deuil, un changement de carrière, une maladie ou une transition de vie a tout bousculé.</p></div>
+  </div>
+  <p style="margin-top:26px"><strong>Vous n'avez pas à tout régler seul.</strong> Il suffit parfois d'un espace sûr pour dire ce qui est là, puis de quelques outils pour reprendre du pouvoir sur la suite.</p>
+</div></section>
+
+<!-- 3. THÈMES -->
+<section class="alt"><div class="wrap">
+  <h2>Les enjeux sur lesquels nous travaillons</h2>
+  <div class="chips">
+    <span>Communication</span><span>Deuil</span><span>Transition de vie et de carrière</span>
+    <span>Maladie et adaptation</span><span>Anxiété et évitement situationnel</span>
+    <span>Confusion et prise de décision</span><span>Briser l'isolement</span><span>Ventiler dans un espace sécuritaire</span>
+  </div>
+</div></section>
+
+<!-- 4. APPROCHE -->
+<section><div class="wrap">
+  <h2>Une approche claire, humaine et orientée vers l'action</h2>
+  <p>Nous clarifions <strong>un enjeu précis</strong> à la fois, avec de l'écoute et de l'enseignement. L'écoute sert à démêler vos enjeux, qui sont uniques à vous. Les outils vous permettent de passer à l'action.</p>
+  <div class="grid">
+    <div class="card"><h3>Empowerment</h3><p>Vous restez au centre. Nous renforçons votre capacité à choisir et à agir.</p></div>
+    <div class="card"><h3>Axée sur les solutions</h3><p>Nous partons de ce que vous voulez changer et des petits pas qui fonctionnent.</p></div>
+    <div class="card"><h3>Base cognitivo-comportementale</h3><p>Nous observons le lien entre vos pensées, vos émotions et vos comportements.</p></div>
+  </div>
+</div></section>
+
+<!-- 5. CRÉDIBILITÉ -->
+<section class="alt"><div class="wrap">
+  <div class="coach">
+    <img src="photo-coach.jpg" alt="Votre coach LienSocial">
+    <div><h2>Votre coach : une formation sérieuse et beaucoup de pratique</h2><p>Spécialisée en relation d'aide, votre coach vous accueille avec écoute, douceur et rigueur.</p></div>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>800 h+</b>de stage en milieu professionnel</div>
+    <div class="stat"><b>34+</b>supervisions de coaching en direct</div>
+    <div class="stat"><b>100 h+</b>de pratique délibérée entre collègues</div>
+    <div class="stat"><b>12 h+</b>d'animation de groupe (4 à 10 personnes)</div>
+  </div>
+  <ul>
+    <li><strong>Formation universitaire :</strong> baccalauréat de l'Université du Québec en Abitibi-Témiscamingue (UQAT).</li>
+    <li><strong>Formation en coaching depuis plus de 3 ans et demi :</strong> parcours Précog (Leadership, Expertise, Momentum et Expansion).</li>
+    <li><strong>Supervision :</strong> séances en équipe supervisées par le Dr Guillaume Dulude, de Psycom.</li>
+    <li><strong>Communication appliquée :</strong> formations Psycom 1-2-3 et Psycom Odyssée.</li>
+    <li><strong>Amélioration continue :</strong> groupe de pratique privé avec des coachs de trois cohortes.</li>
+  </ul>
+  <div class="disclaimer">Le coaching n'est pas un service de psychothérapie. Nous ne posons aucun diagnostic.</div>
+</div></section>
+
+<!-- 6. DÉROULEMENT -->
+<section><div class="wrap">
+  <h2>Comment ça se passe</h2>
+  <div class="steps">
+    <div class="step"><h3>Réservez</h3><p>Choisissez l'heure qui vous convient dans l'agenda en ligne.</p></div>
+    <div class="step"><h3>Parlez et clarifiez</h3><p>En visioconférence, vous exposez votre enjeu. Nous le démêlons ensemble.</p></div>
+    <div class="step"><h3>Repartez avec un plan</h3><p>Des outils concrets et un prochain pas réaliste à poser.</p></div>
+  </div>
+</div></section>
+
+<!-- 7. TARIFS -->
+<section class="alt" id="rdv"><div class="wrap">
+  <h2 style="text-align:center">Tarifs simples et transparents</h2>
+  <div class="price">
+    <div class="plan"><h3>Une rencontre</h3><div class="p">100 $</div><p>Pour clarifier un enjeu précis.</p>
+      <a class="btn" href="CALENDLY_LIEN_ICI" target="_blank" rel="noopener">Réserver</a></div>
+    <div class="plan best"><h3>Forfait 3 rencontres</h3><div class="p">180 $ <small>(60 $ / rencontre)</small></div><p>Économisez 120 $ et approfondissez votre démarche.</p>
+      <a class="btn" href="CALENDLY_LIEN_ICI" target="_blank" rel="noopener">Réserver mon forfait</a></div>
+  </div>
+  <p class="note" style="text-align:center">Annulation sans frais jusqu'à 48 h avant la rencontre. Après ce délai, des frais de 50 % s'appliquent (forfait : 50 % du prix au prorata de la rencontre). La politique de confidentialité sera remplie lors de la première consultation.</p>
+</div></section>
+
+<!-- 8. AIMANT À PROSPECTS -->
+<section><div class="wrap">
+  <div class="lead">
+    <h2>Pas encore prêt(e)? Commencez par un mini-bilan gratuit</h2>
+    <p>Un court PDF de questions de réflexion pour nommer ce qui vous pèse.</p>
+    <form action="URL_FORMULAIRE_ICI" method="post">
+      <input type="email" name="email" placeholder="Votre courriel" required>
+      <button class="btn" type="submit" style="border:0;cursor:pointer">Recevoir le mini-bilan</button>
+    </form>
+  </div>
+</div></section>
+
+<!-- 9. FAQ -->
+<section class="alt"><div class="wrap">
+  <h2>Questions fréquentes</h2>
+  <details><summary>Le coaching, est-ce de la psychothérapie?</summary><p>Non. Nous n'offrons pas de suivi psychothérapeutique. Notre approche vise à clarifier un enjeu précis par l'écoute et l'enseignement.</p></details>
+  <details><summary>J'ai déjà un diagnostic. Puis-je consulter?</summary><p>Oui, à condition d'être suivi en parallèle pour un trouble reconnu au DSM-5 et de nous en aviser. Nous pouvons ainsi vous accompagner sans nuire à vos soins médicaux. Nous ne posons aucun diagnostic.</p></details>
+  <details><summary>Comment se déroulent les rencontres?</summary><p>En visioconférence seulement, à partir de l'endroit où vous êtes.</p></details>
+  <details><summary>Combien de rencontres me faut-il?</summary><p>Cela dépend de votre enjeu. Beaucoup de personnes commencent par une rencontre ou le forfait de trois rencontres.</p></details>
+  <details><summary>Et si je dois annuler?</summary><p>Prévenez-nous au moins 48 h à l'avance pour éviter des frais de 50 %.</p></details>
+  <details><summary>Mes informations sont-elles confidentielles?</summary><p>Oui. La politique de confidentialité sera remplie avec vous lors de la première consultation.</p></details>
+</div></section>
+
+<!-- 10. APPEL FINAL -->
+<section class="final"><div class="wrap">
+  <h2>Faites le premier pas dès aujourd'hui</h2>
+  <p>Un espace sécuritaire, une écoute attentive et des outils pour avancer vous attendent.</p>
+  <a class="btn" href="CALENDLY_LIEN_ICI" target="_blank" rel="noopener">Prendre rendez-vous avec une coach</a>
+</div></section>
+
+<footer><div class="wrap">
+  <p><strong>LienSocial</strong> · Coaching en relation d'aide · Visioconférence</p>
+  <p>Ceci n'est pas un service de psychothérapie. Besoin de parler à quelqu'un maintenant? Appelez <a href="tel:811">Info-Social 811</a> (option 2), 24 h/24, 7 j/7. En cas d'urgence, composez le <a href="tel:911">911</a>.</p>
+  <p>© <span id="y"></span> LienSocial. Tous droits réservés.</p>
+</div></footer>
+<a class="btn sticky" href="CALENDLY_LIEN_ICI" target="_blank" rel="noopener">Prendre rendez-vous</a>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body></html>
